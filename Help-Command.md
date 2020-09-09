@@ -1,4 +1,4 @@
-# Help Command
+# Help
 
 provides information about a command to the user
 
