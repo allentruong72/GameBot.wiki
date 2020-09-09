@@ -1,3 +1,3 @@
 # Table of Contents
 
-- `help`
+- [`help`](https://github.com/allentruong72/GameBot/wiki/Help)
