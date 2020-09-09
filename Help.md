@@ -1,5 +1,3 @@
-# Help
-
 provides information about a command to the user
 
 `~help` - the bot will send a private message listing all the available commands
